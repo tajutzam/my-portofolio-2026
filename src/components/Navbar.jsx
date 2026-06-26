@@ -49,14 +49,15 @@ const Navbar = () => {
 
         {/* Desktop CTA & Theme Toggle */}
         <div className="hidden md:flex items-center gap-4">
-          <button 
+          <button
             onClick={toggleDarkMode}
             className="p-2 rounded-full bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors"
           >
             {isDark ? <Sun size={20} /> : <Moon size={20} />}
           </button>
-          <a 
-            href="#download" 
+          <a
+            target='_blank'
+            href="https://drive.google.com/file/d/1xrokGDbqT7mN3urH5q-BO87P8yQsS07H/preview"
             className="inline-flex items-center justify-center px-6 py-2.5 border border-primary text-primary font-medium rounded-md hover:bg-primary hover:text-white transition-colors duration-300 text-sm"
           >
             Download CV
@@ -65,7 +66,7 @@ const Navbar = () => {
 
         {/* Mobile Menu Toggle */}
         <div className="md:hidden flex items-center gap-4">
-          <button 
+          <button
             onClick={toggleDarkMode}
             className="p-2 rounded-full bg-gray-100 dark:bg-slate-800 text-gray-600 dark:text-gray-300 transition-colors"
           >
@@ -85,8 +86,8 @@ const Navbar = () => {
           <a href="#experience" onClick={() => setIsOpen(false)} className="text-dark dark:text-gray-200 font-medium hover:text-primary transition-colors">Experience</a>
           <a href="#portfolio" onClick={() => setIsOpen(false)} className="text-dark dark:text-gray-200 font-medium hover:text-primary transition-colors">Portfolio</a>
           <hr className="border-gray-100 dark:border-slate-800 my-2" />
-          <a 
-            href="#download" 
+          <a
+            href="#download"
             onClick={() => setIsOpen(false)}
             className="inline-flex items-center justify-center px-6 py-2.5 bg-primary text-white font-medium rounded-md hover:bg-primary-dark transition-colors duration-300 text-sm"
           >

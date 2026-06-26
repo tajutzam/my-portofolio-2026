@@ -103,17 +103,11 @@ const Hero = () => {
             />
           </div>
           
-          {/* Side vertical text - decorative */}
           <div className="absolute top-1/2 -right-12 -translate-y-1/2 rotate-90 text-xs tracking-[0.2em] text-gray-400 dark:text-gray-500 font-medium uppercase whitespace-nowrap transition-colors">
             {personal_info.role.split(' / ')[0]}
           </div>
           
-          {/* Side social icons */}
-          <div className="absolute bottom-0 -right-8 flex flex-col gap-4 text-primary">
-             <div className="w-6 h-6 flex items-center justify-center rounded-full bg-green-50 dark:bg-primary/10 cursor-pointer hover:bg-primary hover:text-white transition-colors">f</div>
-             <div className="w-6 h-6 flex items-center justify-center rounded-full bg-green-50 dark:bg-primary/10 cursor-pointer hover:bg-primary hover:text-white transition-colors">t</div>
-             <div className="w-6 h-6 flex items-center justify-center rounded-full bg-green-50 dark:bg-primary/10 cursor-pointer hover:bg-primary hover:text-white transition-colors">in</div>
-          </div>
+         
         </div>
       </div>
     </section>
