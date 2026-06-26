@@ -1,0 +1,94 @@
+{
+  "personal_info": {
+    "name": "Mohammad Tajut Zamzami",
+    "nickname": "Zam",
+    "dateBirth" : "30 september 2022",
+    "location": "Banyuwangi Regency, East Java, Indonesia",
+    "role": "Freelance Software Engineer / Backend Developer",
+    "bio": "I am Mohammad Tajut ZamZami, 24 years old, living in Indonesia, East Java, Banyuwangi Regency and I like watching films, drinking coffee, watching the Indonesian national football team, and working as a freelance software engineer. I got this job through word of mouth, like helping informatics students complete their assignments. In the winter of 2021, I studied information technology at Jember State Polytechnic.",
+    "links": {
+      "github": "https://github.com/tajutzam",
+      "linkedin": "https://linkedin.com/in/mohammad-tajut-zam-zami"
+    },
+    "connections": 493
+  },
+  "skills": [
+    "PHP",
+    "Laravel",
+    "Flutter",
+    "Express JS",
+    "Java",
+    "Bootstrap 5",
+    "Next.js",
+    "Spring Boot",
+    "CodeIgniter",
+    "Python"
+  ],
+  "experience": [
+    {
+      "role": "Lead Backend Engineer",
+      "company": "Adma Digital Solusi",
+      "location": "Remote",
+      "period": "September 2026 - Present",
+      "description": "Leading the backend development team."
+    },
+    {
+      "role": "Backend Engineer",
+      "company": "Adma Digital Solusi",
+      "location": "Remote",
+      "period": "September 2025 - September 2026",
+      "description": "I am a Backend Developer working with team"
+    },
+    {
+      "role": "Backend Developer",
+      "company": "Teaching Factory - Jember State Polytechnic",
+      "location": "Jember, East Java, Indonesia",
+      "period": "October 2023 - Present",
+      "description": "I am a Backend Developer working with the Dkantin Project. Using Laravel."
+    },
+    {
+      "role": "Fullstack Developer",
+      "company": "Ray Souvenir",
+      "location": "Bandung, West Java, Indonesia",
+      "period": "September 2023 - November 2023",
+      "description": "Creating Company Profile Website Ray Souvenir"
+    },
+    {
+      "role": "Web Developer",
+      "company": "Bappeda Banyuwangi",
+      "location": "Banyuwangi, East Java, Indonesia",
+      "period": "December 2022 - March 2023",
+      "description": "Create a data management and archive application within BAPPEDA BANYUWANGI"
+    }
+  ],
+  "projects": [
+    {
+      "title": "DKantin – Jember State Polytechnic",
+      "role": "Fullstack | Laravel",
+      "client": "Teaching Factory, Jember State Polytechnic",
+      "url": "https://dikantin.com/",
+      "description": "I developed a backend RESTful API using the Laravel framework for the DKantin application, which is used by Jember State Polytechnic. The system implements bearer token authentication for secure access."
+    },
+    {
+      "title": "Daily Inpatient Census Reporting System – Reda Bolo Regional Public Hospital",
+      "role": "Fullstack | Laravel",
+      "client": "Reda Bolo Regional Public Hospital",
+      "url": "https://zam-dev.vercel.app/zam-dev.vercel.app",
+      "description": "I developed a medical records system to manage and track patient admissions, discharges, and inpatient data for hospital reporting purposes."
+    },
+    {
+      "title": "Company Profile With CMS – Ray Souvenir Bandung",
+      "role": "Fullstack | Laravel",
+      "client": "Ray Souvenir",
+      "url": "https://raysouvenir.com/",
+      "description": "I developed a website for the needs of souvenir shops in Bandung professionally"
+    },
+    {
+      "title": "SIBARU | Sistem Informasi Integrasi Rutan Boyolali",
+      "role": "Fullstack | Laravel",
+      "client": "Rutan Boyolali",
+      "url": "https://sibaru.web.id/",
+      "description": "Developed a QR Code-based Inmate Proposal Information System for detention centers (Rutan) using the Laravel framework. This system digitizes and accelerates the submission process, ensuring better data accuracy and tracking."
+    }
+  ]
+}
